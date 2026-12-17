@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-001314-A7A5-ExactGeneralizedFourCycleForcingThreshold",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "24ec65f19a72fdc0da6cef73d564df83c297b5d30b8affcd193689fbfece1a08",
+      "source": {
+        "revision": "64649f5234f262f9f02f3ca2d6de97891bc17be2",
+        "path": "README.md",
+        "sha256": "39664dd036d0031f660be4e44cb43529d7c18283b1812f006901846642e7ded9",
+        "authors": [
+          "Zoltán Füredi"
+        ],
+        "locator": "Füredi (1984), Section 1, Conjecture 1.4, printed p. 162, second sentence. The maximum avoiding size is converted to the least forcing count by adding one.",
+        "prior_credit": "Zoltán Füredi proposed the exact extremal formula in Conjecture 1.4 and gave its lower-bound construction after Theorem 1.2. Hao Huang, Jie Ma, and Tianchi Yang prove the exact formula and characterize the equality cases in Theorem 1.2. Yilin Liu’s manuscript proves the same eventual exact value in Theorem 1."
+      },
+      "reading": {
+        "en": {
+          "statement": "Füredi conjectured that for every fixed integer $t\\ge 4$ and all sufficiently large $n$, the maximum number of edges avoiding a generalized four-cycle is\n$$M_t(n)=\\binom{n-1}{t-1}+\\left\\lfloor\\frac{n-1}{t}\\right\\rfloor.$$\nIn terms of the least forcing threshold, the same conjecture is\n$$F_t(n)=\\binom{n-1}{t-1}+\\left\\lfloor\\frac{n-1}{t}\\right\\rfloor+1.$$",
+          "title": "The Erdős–Füredi conjecture on the exact generalized four-cycle forcing threshold",
+          "value": "The equality captures both the largest avoiding family and the least edge count that forces the configuration, including the finite correction to the leading term."
+        },
+        "zh": {
+          "statement": "Füredi 猜想，对每个固定的整数 $t\\ge 4$，当 $n$ 充分大时，不含广义四圈的最大边数为\n$$M_t(n)=\\binom{n-1}{t-1}+\\left\\lfloor\\frac{n-1}{t}\\right\\rfloor.$$\n等价地，最小强迫阈值为\n$$F_t(n)=\\binom{n-1}{t-1}+\\left\\lfloor\\frac{n-1}{t}\\right\\rfloor+1.$$",
+          "title": "广义四圈的精确强迫阈值的 Erdős–Füredi 猜想",
+          "value": "这个等式同时确定最大避形边数和最小强迫边数，并保留首项之外的有限修正。"
+        }
+      }
+    }
+  }
 }
